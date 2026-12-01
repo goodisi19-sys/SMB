@@ -1,0 +1,17 @@
+# User-supplied game data: never commit ROMs or extracted proprietary assets
+*.nes
+*.NES
+*.fds
+*.rom
+*.zip
+*.apk
+*.aab
+*.pck
+roms/
+private-rom/
+extracted-rom-assets/
+.godot/
+.gradle/
+local.properties
+*.jks
+*.keystore
